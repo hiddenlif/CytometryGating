@@ -4,6 +4,23 @@ An early development repository for reviewable cell therapy flow cytometry analy
 
 Current capabilities: retrieve public FCS files with checksum verification, inventory channels and event counts, detect identical ordered event matrices, and run an engineering gate-transfer check between openCyto and FlowKit. **Biological population gating and expert-agreement performance have not been validated.**
 
+## Check coverage
+
+| FCS files | Count | Why the number changes |
+|---|---:|---|
+| Cataloged | 165 | Four public datasets |
+| Downloaded and parsed | 159 | Six downloads failed |
+| Gate fitted in openCyto and transferred to FlowKit | 71 | This check covers only the available HER2 CAR-T files |
+
+| FlowJo author workspaces | Count | Why the number changes |
+|---|---:|---|
+| Cataloged | 4 | |
+| Replayed | 3 | One download failed |
+
+File counts cannot establish performance across donors. The source methods report one leukopak donor shared across the CAR/GFP knock-in experiments and one Treg donor. A matching gate transfer shows that the two tools agree on the same threshold. It does not show that the gate is biologically correct.
+
+[Testing receipt](reports/testing-validation.json) · [results for each file](docs/assets/testing/file-results.csv) · [example plot with author gates](docs/assets/testing/bbb346f11e2432c8.png)
+
 ## Engineering review
 
 Start with the [scatterplots and results](docs/TESTING.md), [architecture and reproducibility](docs/ENGINEERING.md), and [automated checks](https://github.com/hiddenlif/CytometryGating/actions/workflows/validate.yml). The workflow runs the 22 regression cases in a non-root, read-only Python container without runtime networking and checks committed report assets. Real-FCS and R checks are separately documented local executions.
