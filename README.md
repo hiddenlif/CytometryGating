@@ -1,6 +1,24 @@
-# Cytometry Gating: Public FCS Engineering and Gate Transfer
+<h1>
+<picture>
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="docs/repository/cover-phone-dark.svg">
+  <source media="(max-width: 560px)" srcset="docs/repository/cover-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/repository/cover-dark.svg">
+  <img src="docs/repository/cover.svg" width="100%" alt="Cytometry Gating: Public FCS Engineering and Gate Transfer. Schematic illustration. A sparse field of open points with one polygon drawn around a cluster of filled points.">
+</picture>
+</h1>
 
-An early development repository for reviewable cell therapy flow cytometry analysis with **openCyto** and **FlowKit**. The initial application is CAR-T process development and characterization. CAR-NK and other T-cell datasets are separate compatibility cohorts.
+<p align="center"><a href="#check-coverage"><b>Coverage</b></a> · <a href="#setup"><b>Setup</b></a> · <a href="docs/assets/testing/file-results.csv"><b>Files</b></a> · <a href="tests/"><b>Tests</b></a></p>
+
+**Can two tools reproduce the same gate?** This development project checks file handling and gate transfer between **openCyto** and **FlowKit**.
+
+<picture>
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="docs/repository/guide-phone-dark.svg">
+  <source media="(max-width: 560px)" srcset="docs/repository/guide-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/repository/guide-dark.svg">
+  <img src="docs/repository/guide.svg" width="100%" alt="Engineering coverage. 165 FCS files cataloged, 159 parsed and 71 HER2 files in the transfer check.">
+</picture>
+
+The initial application is CAR-T process development and characterization. CAR-NK and other T-cell datasets are separate compatibility cohorts.
 
 Current capabilities: retrieve public FCS files with checksum verification, inventory channels and event counts, detect identical ordered event matrices, and run an engineering gate-transfer check between openCyto and FlowKit. **Biological population gating and expert-agreement performance have not been validated.**
 
